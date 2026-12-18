@@ -1,50 +1,64 @@
-# Assalamu Alaikum, I'm Musab Al Hasan Khan Nipu👋 
+# Assalamu Alaikum, I'm Musab Al Hasan Khan Nipu 👋
 
-Fusing academic learning with practical expertise, I am a **Jr. Flutter Developer** in my final semester of **Computer Science**. I specialize in building sleek, modern, and high-performance mobile solutions with absolute dedication to clean code."
+**Flutter Developer Intern** at **European IT Solutions** & Final-Year **Computer Science** student passionate about building scalable, high-performance mobile applications with **Clean Architecture**, **Riverpod 3.x**, and modern **Material 3** UI craft.
 
 🚀 **[View My Live Portfolio](https://khannipu-bd.github.io/portfolio/)**
 
-### 🛠️ Technical Skills
-- **Languages:** Dart, Java (Basic)
-- **Frameworks:** Flutter 
-- **State Management:** Reverpod, setState
-- **Backend & Database:** Firebase Integration, Firestore, REST APIs, JSON Parsing.
-- **Tools & Workflow:** Android Studio, Git & GitHub, VS Code
 
+### 💼 Experience
+
+**Flutter Developer Intern — European IT Solutions** *(Present)*
+- Building the core **LMS & Course Management Mobile App** for **European IT Institute** from the ground up *(Production / Private Repository)*.
+- Implementing scalable **Feature-First Clean Architecture** with **Riverpod 3.x**, **GoRouter**, and centralized **Dio** networking.
+- Handling secure REST API integration, **JWT Access & Refresh Token** authentication flows, and responsive Material 3 UI components.
+
+### 🛠️ Technical Skills
+
+- **Languages:** Dart, Java (Basic)
+- **Framework & UI:** Flutter, Material 3, Responsive & Adaptive UI, Custom Animations
+- **State Management & Routing:** Riverpod 3.x (`Notifier` / `AsyncNotifier`), GoRouter
+- **Architecture & Networking:** Feature-First Clean Architecture, Dio, REST APIs, JWT Auth, JSON Serialization
+- **Backend & Storage:** Firebase (Auth, Cloud Firestore, Cloud Messaging), `flutter_secure_storage`, `SharedPreferencesAsync`
+- **Tools & Workflow:** Android Studio, VS Code, Git & GitHub, GitHub Actions (CI/CD), AI-Assisted Engineering (Gemini Skills)
+
+### 🌟 Open-Source Highlight
+
+🤖 **[flutter-skills — 16 Production-Ready Flutter Skills for Gemini](https://github.com/khannipu-bd/flutter-skills)**
+- An open-source collection of **16 specialized AI agent skills** enforcing Feature-First Clean Architecture, Riverpod 3.x Stable, GoRouter, Dio, Security Hardening, Testing, and Modern UI Craft.
+- *Tech Stack:* Flutter Standards, Riverpod 3.x, Clean Architecture, MIT Licensed
 
 ### 📁 Featured Projects
-🏋️‍♂️** My Gym – Premium Gym Management System**
--A comprehensive multi-role solution for gym owners and members featuring a premium dark UI and all-in-one management tools within a single application.
 
-🚀 Key Features
-- Dual-Role App (Admin & Member): Both admins and members access their respective features securely through a single app based on their user role.
-- Personalized Training & Nutrition: Admins can design and assign dedicated workout and diet plans tailored specifically for each individual member.
-- Automated Account Locking: Tracks remaining membership days in real time, automatically locking accounts upon plan expiry or an explicit admin block.
-- Full Health Profiles & Tracking: Admins can view complete member health information and track plan progress dynamically.
-- Push Notifications & Communication: Admins can broadcast and push notifications directly to users to keep them motivated and updated.
+#### 🏋️‍♂️ My Gym — Premium Gym Management System
+A comprehensive multi-role solution for gym owners and members featuring a modern dark UI and all-in-one management tools within a single application.
+- **Dual-Role Access (Admin & Member):** Secure role-based routing and dashboards inside one unified app.
+- **Personalized Training & Nutrition:** Admins design and assign custom workout and diet plans for individual members.
+- **Automated Account Locking:** Real-time membership tracking that automatically locks expired or blocked accounts.
+- **Health Profiles & Push Notifications:** Dynamic member progress tracking with Firebase Cloud Messaging broadcasts.
+- **Tech Stack:** Flutter, Dart, Riverpod, Clean Architecture, Firebase (Auth, Firestore, FCM)
 
-🛠️ *Tech Stack & Architecture*
-- Frontend: Flutter & Dart (Premium Dark UI)
-- Backend: Firebase (Authentication, Cloud Firestore for real-time streaming, Cloud Messaging)
-State Management: Riverpod (Clean architecture & reactive controller states)
+#### 📝 Easy Task — Productivity & Task Manager
+A clean, feature-rich task management app built for seamless daily productivity with local scheduled notifications and adaptive UI.
+- **Tech Stack:** Flutter, Riverpod, Clean Architecture, Shared Preferences, Local Notifications
 
-🗺️ **Google Maps Engine App**
-- Features live location tracking, custom map markers, geo-fencing, and polyline routing.
-- *Tech Stack:* Flutter, Google Maps API, Geolocator
+#### 🗺️ Google Maps Engine App
+Location-based mobile application featuring live GPS tracking, custom map markers, geo-fencing, and polyline routing.
+- **Tech Stack:** Flutter, Google Maps API, Geolocator
 
-☁️ **Dynamic Weather Platform**
-- Real-time global weather dashboard with live API data streaming and error-handling layouts.
-- *Tech Stack:* Flutter, OpenWeather API, HTTP Client
+#### ☁️ Dynamic Weather Platform
+Real-time global weather dashboard with live API data streaming, clean state management, and graceful error-handling layouts.
+- **Tech Stack:** Flutter, OpenWeather API, REST APIs
 
-📝 **Easy Task**
-- A modern, feature-rich Task Management app built with Flutter using Clean Architecture, Riverpod state management, and Local Scheduled Notifications for seamless daily productivity.
-- *Tech Stack:* Flutter, Riverpod, Shared Preferences.
-🎨 Clean Architecture & Adaptive UI
+
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=khannipu-bd&show_icons=true&theme=radical" alt="Musab Al Hasan Khan Nipu's GitHub Stats" />
+</p>
+
 
 ### 📫 Let's Connect!
 
-- 📧 **Email:** [khannipu.bd@gmail.com](mailto:khannipu.bd@gmail.com) <!-- TODO: Replace with your email -->
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=khannipu-bd&show_icons=true&theme=radical" alt="KhanNipu's GitHub Stats" />
-</p>
+- 📧 **Email:** [khannipu.bd@gmail.com](mailto:khannipu.bd@gmail.com)
+- 🌐 **Portfolio:** [khannipu-bd.github.io/portfolio](https://khannipu-bd.github.io/portfolio/)
