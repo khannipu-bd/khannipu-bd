@@ -61,7 +61,7 @@ Real-time global weather dashboard with live API data streaming, clean state man
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=khannipu-bd&show_icons=true&count_private=true&hide_rank=true&theme=radical" alt="Musab Al Hasan Khan Nipu's GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=khannipu-bd&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&theme=radical" alt="Musab Al Hasan Khan Nipu's GitHub Stats" />
 </p>
 
 ---
