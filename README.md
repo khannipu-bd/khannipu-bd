@@ -4,6 +4,7 @@
 
 🚀 **[View My Live Portfolio](https://khannipu-bd.github.io/portfolio/)**
 
+---
 
 ### 💼 Experience
 
@@ -11,6 +12,8 @@
 - Building the core **LMS & Course Management Mobile App** for **European IT Institute** from the ground up *(Production / Private Repository)*.
 - Implementing scalable **Feature-First Clean Architecture** with **Riverpod 3.x**, **GoRouter**, and centralized **Dio** networking.
 - Handling secure REST API integration, **JWT Access & Refresh Token** authentication flows, and responsive Material 3 UI components.
+
+---
 
 ### 🛠️ Technical Skills
 
@@ -21,11 +24,15 @@
 - **Backend & Storage:** Firebase (Auth, Cloud Firestore, Cloud Messaging), `flutter_secure_storage`, `SharedPreferencesAsync`
 - **Tools & Workflow:** Android Studio, VS Code, Git & GitHub, GitHub Actions (CI/CD), AI-Assisted Engineering (Gemini Skills)
 
+---
+
 ### 🌟 Open-Source Highlight
 
 🤖 **[flutter-skills — 16 Production-Ready Flutter Skills for Gemini](https://github.com/khannipu-bd/flutter-skills)**
 - An open-source collection of **16 specialized AI agent skills** enforcing Feature-First Clean Architecture, Riverpod 3.x Stable, GoRouter, Dio, Security Hardening, Testing, and Modern UI Craft.
 - *Tech Stack:* Flutter Standards, Riverpod 3.x, Clean Architecture, MIT Licensed
+
+---
 
 ### 📁 Featured Projects
 
@@ -49,14 +56,15 @@ Location-based mobile application featuring live GPS tracking, custom map marker
 Real-time global weather dashboard with live API data streaming, clean state management, and graceful error-handling layouts.
 - **Tech Stack:** Flutter, OpenWeather API, REST APIs
 
-
+---
 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=khannipu-bd&show_icons=true&theme=radical" alt="Musab Al Hasan Khan Nipu's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=khannipu-bd&show_icons=true&count_private=true&hide_rank=true&theme=radical" alt="Musab Al Hasan Khan Nipu's GitHub Stats" />
 </p>
 
+---
 
 ### 📫 Let's Connect!
 
